@@ -1,0 +1,25 @@
+{
+  "name": "github-api-e2e-playwright",
+  "version": "1.0.0",
+  "description": "E2E tests for a GitHub workflow: REST API + Playwright GUI validation, Allure reports, GitHub Actions",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test tests/github-workflow.e2e.spec.js",
+    "test:negative": "playwright test tests/github-api.negative.spec.js",
+    "report:generate": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
