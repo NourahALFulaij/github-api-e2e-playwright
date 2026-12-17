@@ -1,4 +1,6 @@
 # GitHub API E2E: Playwright (JavaScript) + Allure + GitHub Actions
+**Live Allure report:** 
+https://nourahalfulaij.github.io/github-api-e2e-playwright/
 
 Automated end-to-end test of a realistic GitHub workflow:
 
@@ -79,4 +81,4 @@ npm run report:generate && npm run report:open   # Allure needs Java
 - Playwright docs: https://playwright.dev/docs/api-testing (API testing, `toPass` retries)
 - allure-playwright: https://allurereport.org/docs/playwright/
 - GitHub Actions Pages deployment: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
-- **AI assistant (Claude):** <!-- EDIT: describe honestly where you used it and why, e.g. "used to speed up scaffolding the project structure and workflow YAML; I reviewed, ran and adjusted every file" -->
+- **AI assistant (Claude):** Used to speed up writing the JavaScript code, since my automation background is in Java and Python. I reviewed the coverage and assumptions, ran the suite locally, debugged two GUI failures (a hidden duplicate element and a changed "Closed" label), and set up the CI pipeline, secrets and GitHub Pages myself.
